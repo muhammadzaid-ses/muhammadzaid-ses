@@ -15,16 +15,52 @@ I study software engineering at **FAST-NUCES Islamabad**. I built [Vault Heist](
 
 ## Selected projects
 
-<p align="center">
-  <a href="https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-"><img width="49%" src="assets/vault-heist.webp" alt="Vault Heist — C++17 and SFML. I built binary trees, AVL trees and max heaps from scratch." /></a>
-  <a href="https://github.com/muhammadzaid-ses/UrbanEase-Analytics-System"><img width="49%" src="assets/urbanease.webp" alt="UrbanEase Analytics — a C++ tool for clustering stores by location and forecasting sales." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/muhammadzaid-ses/Battleship-Simulator-Game"><img width="49%" src="assets/battleship.webp" alt="Battleship — a turn-based C++ game with local multiplayer, a computer opponent and a saved leaderboard." /></a>
-  <a href="https://github.com/muhammadzaid-ses/Library-Management-System"><img width="49%" src="assets/library.webp" alt="Library Management System — a Python tool for searching books and tracking loans and returns." /></a>
-</p>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-"><strong>Vault Heist</strong></a><br>
+      <sub>C++ · Tree traversal puzzle</sub><br><br>
+      <a href="https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-#project-screens"><img width="100%" src="assets/vault-heist.webp" alt="Four correct moves in preorder. The next room is 69."></a><br>
+      <a href="https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-#project-screens">All screens</a> &nbsp; · &nbsp; <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/vault-heist">Project page</a>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://github.com/muhammadzaid-ses/Battleship-Simulator-Game"><strong>Battleship Simulator</strong></a><br>
+      <sub>C++ · Player vs. computer</sub><br><br>
+      <a href="https://github.com/muhammadzaid-ses/Battleship-Simulator-Game#project-screens"><img width="100%" src="assets/battleship.webp" alt="Both players have five points. The computer hit the ship at row 8, column 0."></a><br>
+      <a href="https://github.com/muhammadzaid-ses/Battleship-Simulator-Game#project-screens">All screens</a> &nbsp; · &nbsp; <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/battleship">Project page</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://github.com/muhammadzaid-ses/UrbanEase-Analytics-System"><strong>UrbanEase Analytics System</strong></a><br>
+      <sub>C++ · Store performance</sub><br><br>
+      <a href="https://github.com/muhammadzaid-ses/UrbanEase-Analytics-System#project-screens"><img width="100%" src="assets/urbanease.webp" alt="Store 5 has the highest profit of the five shown, at PKR 25,957,452."></a><br>
+      <a href="https://github.com/muhammadzaid-ses/UrbanEase-Analytics-System#project-screens">All screens</a> &nbsp; · &nbsp; <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/urbanease">Project page</a>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://github.com/muhammadzaid-ses/Library-Management-System"><strong>Library Management System</strong></a><br>
+      <sub>Python · Book loans</sub><br><br>
+      <a href="https://github.com/muhammadzaid-ses/Library-Management-System#project-screens"><img width="100%" src="assets/library.webp" alt="After one checkout, two of the three copies of Grokking Algorithms are available."></a><br>
+      <a href="https://github.com/muhammadzaid-ses/Library-Management-System#project-screens">All screens</a> &nbsp; · &nbsp; <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/library">Project page</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://github.com/muhammadzaid-ses/python-project-1"><strong>To-Do List</strong></a><br>
+      <sub>Python · Task manager</sub><br><br>
+      <a href="https://github.com/muhammadzaid-ses/python-project-1#project-screens"><img width="100%" src="assets/todo.webp" alt="Option 2 lists all three tasks in the order they were added."></a><br>
+      <a href="https://github.com/muhammadzaid-ses/python-project-1#project-screens">All screens</a> &nbsp; · &nbsp; <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/todo">Project page</a>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://github.com/muhammadzaid-ses/python-project-2"><strong>Expense Tracker</strong></a><br>
+      <sub>Python · Running totals</sub><br><br>
+      <a href="https://github.com/muhammadzaid-ses/python-project-2#project-screens"><img width="100%" src="assets/expenses.webp" alt="The running total reaches $45.25 after three entries."></a><br>
+      <a href="https://github.com/muhammadzaid-ses/python-project-2#project-screens">All screens</a> &nbsp; · &nbsp; <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/expenses">Project page</a>
+    </td>
+  </tr>
+</table>
 
-Each illustration links to its repository. On my portfolio you can [try a sales forecast](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/urbanease), [explore the hostel dashboard](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/hostel) or [ask my Digital Twin](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/ask) about my work in English or Roman Urdu.
+These screens come from runs of my C++ and Python projects. Open a screenshot to see the rest of the run and the source code.
 
 **[All 11 projects ↗](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)** &nbsp; · &nbsp; [Portfolio source ↗](https://github.com/muhammadzaid-ses/Portfolio-Website) &nbsp; · &nbsp; [All repositories ↗](https://github.com/muhammadzaid-ses?tab=repositories)
 
