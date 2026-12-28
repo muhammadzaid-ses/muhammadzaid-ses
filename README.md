@@ -1,53 +1,49 @@
-<div align="center">
+<p align="center">
+  <a href="assets/zaid-halftone.webp"><img src="assets/profile-banner.webp" width="100%" alt="Muhammad Zaid, Software Engineer. A gold halftone portrait beside a binary tree." /></a>
+</p>
 
-![Muhammad Zaid](assets/profile-banner.svg)
+<p align="center">
+  <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/"><img width="146" alt="Visit my portfolio" src="assets/portfolio.svg" /></a>
+  <a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/cv"><img width="146" alt="Download my CV" src="assets/cv.svg" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-zaid-8396353a8/"><img width="146" alt="LinkedIn" src="assets/linkedin.svg" /></a>
+  <a href="https://leetcode.com/u/MZaId1506/"><img width="146" alt="LeetCode" src="assets/leetcode.svg" /></a>
+</p>
 
-### Software Engineering Student @ FAST-NUCES Islamabad
+I study software engineering at **FAST-NUCES Islamabad**. I built [Vault Heist](https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-) to make binary search trees playable. Each node is a room, and every wrong turn raises the alarm. Can you reach room 57 in two moves?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-zaid-8396353a8) [![LeetCode](https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/MZaId1506/) [![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mzaidoofficial60@gmail.com)
+<a href="https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/vault-heist"><img width="100%" src="assets/vault-route.svg" alt="Play Vault Heist. To find room 57, go right from 48 to 68, then left to 57." /></a>
 
-</div>
+## Selected projects
 
-## About me
+<p align="center">
+  <a href="https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-"><img width="49%" src="assets/vault-heist.webp" alt="Vault Heist — C++17 and SFML. I built binary trees, AVL trees and max heaps from scratch." /></a>
+  <a href="https://github.com/muhammadzaid-ses/UrbanEase-Analytics-System"><img width="49%" src="assets/urbanease.webp" alt="UrbanEase Analytics — a C++ tool for clustering stores by location and forecasting sales." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/muhammadzaid-ses/Battleship-Simulator-Game"><img width="49%" src="assets/battleship.webp" alt="Battleship — a turn-based C++ game with local multiplayer, a computer opponent and a saved leaderboard." /></a>
+  <a href="https://github.com/muhammadzaid-ses/Library-Management-System"><img width="49%" src="assets/library.webp" alt="Library Management System — a Python tool for searching books and tracking loans and returns." /></a>
+</p>
 
-I'm Muhammad Zaid, a software engineering student and UI/UX designer based in Islamabad, Pakistan. I enjoy building interactive games, exploring data structures and algorithms, and designing responsive applications. My focus is connecting thoughtful interfaces with reliable software logic.
+Each illustration links to its repository. On my portfolio you can [try a sales forecast](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/urbanease), [explore the hostel dashboard](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/hostel) or [ask my Digital Twin](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/ask) about my work in English or Roman Urdu.
 
-- BS Software Engineering, FAST-NUCES Islamabad (2025–2029 expected)
-- Honhaar Scholarship recipient
-- Interested in game development, web and mobile applications, and problem solving
+**[All 11 projects ↗](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)** &nbsp; · &nbsp; [Portfolio source ↗](https://github.com/muhammadzaid-ses/Portfolio-Website) &nbsp; · &nbsp; [All repositories ↗](https://github.com/muhammadzaid-ses?tab=repositories)
 
-## Technology toolbox
+## What I use
 
-![Skills](https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nodejs,express,dart,flutter,sqlite,git,github,vscode&perline=7)
+- **Games and algorithms** &nbsp; `C++` `SFML` `Python`
+- **Web and data** &nbsp; `JavaScript` `React` `Node.js` `Express` `SQLite` `HTML` `CSS`
+- **Mobile and design** &nbsp; `Flutter` `Dart` `UI/UX design`
+- **Tools** &nbsp; `Git` `GitHub` `VS Code` `Vite`
 
-## Featured projects
+## My background
 
-<table>
-<tr><td width="50%" align="center"><a href="https://github.com/muhammadzaid-ses/Vault_Heist_Game-using-Trees-"><img width="100%" src="https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-vault-heist.webp" alt="Vault Heist illustration"/></a><br/><b>Vault Heist</b><br/><sub>C++17 · SFML · Trees & heaps</sub></td><td width="50%" align="center"><a href="https://github.com/muhammadzaid-ses/UrbanEase-Analytics-System"><img width="100%" src="https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-urbanease.webp" alt="UrbanEase Analytics illustration"/></a><br/><b>UrbanEase Analytics</b><br/><sub>C++ · Clustering · Forecasting</sub></td></tr>
-<tr><td width="50%" align="center"><a href="https://github.com/muhammadzaid-ses/Battleship-Simulator-Game"><img width="100%" src="https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-battleship.webp" alt="Battleship Simulator illustration"/></a><br/><b>Battleship Simulator</b><br/><sub>C++ · Strategy · Multiplayer</sub></td><td width="50%" align="center"><a href="https://github.com/muhammadzaid-ses/Library-Management-System"><img width="100%" src="https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-library.webp" alt="Library Management illustration"/></a><br/><b>Library Management</b><br/><sub>Python · OOP</sub></td></tr>
-<tr><td width="50%" align="center"><a href="https://github.com/muhammadzaid-ses/python-project-1"><img width="100%" src="https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-todo.webp" alt="To-Do List illustration"/></a><br/><b>To-Do List</b><br/><sub>Python · CLI</sub></td><td width="50%" align="center"><a href="https://github.com/muhammadzaid-ses/python-project-2"><img width="100%" src="https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-expenses.webp" alt="Expense Tracker illustration"/></a><br/><b>Expense Tracker</b><br/><sub>Python · CLI</sub></td></tr>
-</table>
+<img src="assets/zaid-headshot.webp" align="right" width="100" alt="Muhammad Zaid" />
 
-*Project covers are illustrations from my portfolio, not runtime screenshots.*
+I grew up in Hasilpur and joined **FAST-NUCES Islamabad** in 2025. I received the Punjab government’s **Honhaar Scholarship** and expect to complete my BS in Software Engineering in 2029.
 
-### [Developer Portfolio & Digital Twin](https://github.com/muhammadzaid-ses/Portfolio-Website)
+**Course certificates**
 
-An interactive portfolio featuring 11 illustrated projects, interactive previews and a personal question-answering assistant.
+- **Google** · [Crash Course on Python](https://coursera.org/verify/RCZOYI2YHZS3)
+- **IBM** · [Flutter and Dart: Developing iOS, Android, and Mobile Apps](https://coursera.org/verify/L3GDWX0KYX2Z)
 
-## GitHub activity
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=muhammadzaid-ses&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadzaid-ses&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
-## Contact
-
-- Personal: [mzaidoofficial60@gmail.com](mailto:mzaidoofficial60@gmail.com)
-- University: [i253088@isb.nu.edu.pk](mailto:i253088@isb.nu.edu.pk)
-
----
-<div align="center"><sub>Always learning. Always building.</sub></div>
+[Email me](mailto:i253088@isb.nu.edu.pk) &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/muhammad-zaid-8396353a8/)

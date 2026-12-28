@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="338" viewBox="0 0 1120 338" role="img" aria-labelledby="title desc">
+  <title id="title">Vault Heist puzzle. Find room 57.</title>
+  <desc id="desc">Start in room 48, go right to room 68, then left to 57. Try another puzzle on my portfolio.</desc>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.5" fill="#6488ba" opacity=".18"/>
+    </pattern>
+    <linearGradient id="sky">
+      <stop stop-color="#060e1d"/><stop offset="1" stop-color="#112540"/>
+    </linearGradient>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif}
+      .edge{stroke:#597498;stroke-dasharray:3 9;stroke-width:3.5;stroke-linecap:round;fill:none}
+      .route{stroke:#ffb443;stroke-width:5;stroke-linecap:round;fill:none}
+      .rooms circle{fill:#112139;stroke:#526e90;stroke-width:2.5}
+      .win circle{fill:#ffbc55;stroke:#ffcf86}
+      .rooms text{fill:#d9e7f9;font-size:30px;text-anchor:middle;font-weight:bold}
+      .win text{fill:#0a1424}
+      @media (prefers-reduced-motion:no-preference){
+        .pathA{stroke-dasharray:188;animation:forward 6s ease-in-out infinite}
+        .pathB{stroke-dasharray:136;animation:back 6s ease-in-out infinite}
+        .visit{animation:visit 6s ease-in-out infinite}
+        .finish{animation:finish 6s ease-in-out infinite}
+        .ring{animation:ring 6s ease-in-out infinite}
+      }
+      @keyframes forward{0%,15%{stroke-dashoffset:188}35%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:188}}
+      @keyframes back{0%,39%{stroke-dashoffset:136}59%,85%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:136}}
+      @keyframes visit{0%,30%,100%{opacity:0}35%,94%{opacity:1}}
+      @keyframes finish{0%,52%,95%,100%{opacity:0}58%,85%{opacity:1}}
+      @keyframes ring{0%,55%,90%,100%{opacity:0}62%,81%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1120" height="338" rx="26" fill="url(#sky)"/>
+  <rect x="494" width="626" height="338" rx="26" fill="url(#dots)"/>
+  <text x="48" y="90" fill="#ffbf60" font-size="32" font-weight="bold">Vault Heist</text>
+  <text x="46" y="164" fill="#fffaf1" font-size="62" font-weight="bold" letter-spacing="-2.6">Find room 57.</text>
+  <text x="49" y="218" fill="#c3d5eb" font-size="29">Smaller goes left. Larger goes right.</text>
+  <text x="49" y="288" fill="#ffbf60" font-size="30" font-weight="bold">Play the puzzle</text>
+  <path d="M279 285l19-19m-18 0h18v18" fill="none" stroke="#ffbf60" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="edge" d="M806 58L656 168L581 278M656 168L731 278M806 58L956 168L881 278M956 168L1031 278"/>
+  <path class="route pathA" d="M806 58L956 168"/>
+  <path class="route pathB" d="M956 168L881 278"/>
+  <circle class="ring" cx="881" cy="278" r="48" fill="#ffbc55" fill-opacity=".13" stroke="#ffbc55" stroke-width="2"/>
+  <g class="rooms">
+    <g transform="translate(656 168)"><circle r="35"/><text y="10">26</text></g>
+    <g transform="translate(581 278)"><circle r="35"/><text y="10">14</text></g>
+    <g transform="translate(731 278)"><circle r="35"/><text y="10">38</text></g>
+    <g transform="translate(956 168)"><circle r="35"/><text y="10">68</text></g>
+    <g transform="translate(881 278)"><circle r="35"/><text y="10">57</text></g>
+    <g transform="translate(1031 278)"><circle r="35"/><text y="10">81</text></g>
+    <g class="win" transform="translate(806 58)"><circle r="35"/><text y="10">48</text></g>
+    <g class="win visit" transform="translate(956 168)"><circle r="35"/><text y="10">68</text></g>
+    <g class="win finish" transform="translate(881 278)"><circle r="35"/><text y="10">57</text></g>
+  </g>
+</svg>

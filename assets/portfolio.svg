@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="54" viewBox="0 0 180 54" role="img" aria-label="Portfolio">
+ <rect x=".75" y=".75" width="178.5" height="52.5" rx="15" fill="#0b1424" stroke="#2c394f" stroke-width="1.5"/>
+ <g transform="translate(25,13)" fill="none" stroke="#ffb744" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="11"/><ellipse cx="14" cy="14" rx="5" ry="11"/><path d="M3 14h22"/></g>
+ <text x="64" y="34.5" font-family="Arial, sans-serif" fill="#fffaf1" font-weight="bold" font-size="21" letter-spacing="-.5">Portfolio</text>
+</svg>
